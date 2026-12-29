@@ -1,0 +1,79 @@
+{
+  "id": "hard",
+  "order": 4,
+  "nameKey": "difficulty.hard.name",
+  "descriptionKey": "difficulty.hard.desc",
+  "accentColor": "249;115;22",
+  "match": {
+    "durationSec": 300,
+    "targetCaptures": 75,
+    "worldWidth": 3840,
+    "playfieldMinX": 48,
+    "playfieldMaxX": 3792,
+    "cameraMinX": 640,
+    "cameraMaxX": 3200
+  },
+  "player": {
+    "jumpVelocity": 445,
+    "stunDurationSec": 0.80,
+    "postStunIFramesSec": 1.0,
+    "damagePerHit": 1
+  },
+  "resources": {
+    "livesEnabled": true,
+    "initialLives": 3,
+    "maxLives": 3,
+    "cagesEnabled": true,
+    "initialCages": 50,
+    "maxCages": null,
+    "showResourceHud": true
+  },
+  "powerups": {
+    "enabled": true,
+    "unlockCaptureRatio": 0.40,
+    "cageLowRatio": 0.20,
+    "lifeTriggerMode": "CRITICAL_ONLY",
+    "lifeCriticalThreshold": 1,
+    "cageGrantAmount": 5,
+    "lifeGrantAmount": 1,
+    "minIntervalSec": 18.0,
+    "spawnChanceOnCapture": 0.60,
+    "lifetimeSec": 8.0,
+    "lastCageCaptureRule": "RANDOM_50"
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "spawnIntervalSec": 2.70,
+      "maxSimultaneous": 9,
+      "minActiveFloor": 4,
+      "speedMult": 1.15,
+      "weights": { "BASIC": 0.40, "LOW_ATTACK": 0.25, "HIGH_ATTACK": 0.20, "FLYING": 0.15 }
+    },
+    {
+      "wave": 2,
+      "spawnIntervalSec": 2.15,
+      "maxSimultaneous": 13,
+      "minActiveFloor": 5,
+      "speedMult": 1.27,
+      "weights": { "BASIC": 0.15, "LOW_ATTACK": 0.35, "HIGH_ATTACK": 0.30, "FLYING": 0.20 }
+    },
+    {
+      "wave": 3,
+      "spawnIntervalSec": 1.55,
+      "maxSimultaneous": 18,
+      "minActiveFloor": 5,
+      "speedMult": 1.40,
+      "weights": { "BASIC": 0.10, "LOW_ATTACK": 0.35, "HIGH_ATTACK": 0.30, "FLYING": 0.25 }
+    }
+  ],
+  "flyingDino": {
+    "enabled": true,
+    "startWave": 1,
+    "speedX": 470,
+    "telegraphSec": 0.65,
+    "showWarning": true,
+    "swoopZMin": 10,
+    "swoopZMax": 34
+  }
+}

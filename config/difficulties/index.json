@@ -1,0 +1,10 @@
+{
+  "defaultId": "very_easy",
+  "order": [
+    "very_easy",
+    "easy",
+    "normal",
+    "hard",
+    "impossible"
+  ]
+}
